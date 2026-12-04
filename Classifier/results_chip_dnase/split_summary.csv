@@ -1,7 +1,0 @@
-assay,partition,samples,positives,experiments,positive_percent
-ChIP-seq,test,5290,192,1761,3.6294896030245747
-ChIP-seq,train,15872,577,5283,3.6353326612903225
-ChIP-seq,validation,5291,193,1760,3.6477036477036475
-DNase-seq,test,1150,30,363,2.608695652173913
-DNase-seq,train,3448,91,1086,2.6392111368909514
-DNase-seq,validation,1149,30,362,2.6109660574412534
